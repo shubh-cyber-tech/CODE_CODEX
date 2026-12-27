@@ -1,0 +1,30 @@
+{
+  "name": "ai-codebase-documenter",
+  "version": "1.0.0",
+  "description": "Local codebase documentation and onboarding agent",
+  "scripts": {
+    "test": "node --test",
+    "start": "node codebase-agent.mjs",
+    "db:init": "node src/init-db.mjs",
+    "news:collect": "node src/news-cli.mjs collect",
+    "news:list": "node src/news-cli.mjs list",
+    "news:brief": "node src/briefing-cli.mjs",
+    "pipeline": "node src/pipeline-cli.mjs",
+    "dashboard": "node src/dashboard.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "openai": "^7.82.1",
+    "rss-parser": "^3.13.0",
+    "tree-sitter-javascript": "^0.25.0",
+    "tree-sitter-python": "^0.25.0",
+    "web-tree-sitter": "^0.27.3"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  }
+}
